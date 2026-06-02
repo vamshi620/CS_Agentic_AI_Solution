@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>preview</LangVersion>
+    <RootNamespace>AutoQ.AgenticAI.Plugins</RootNamespace>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.SemanticKernel" Version="1.30.0" />
+    <PackageReference Include="Microsoft.SemanticKernel.Connectors.AzureOpenAI" Version="1.30.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AutoQ.AgenticAI.Domain\AutoQ.AgenticAI.Domain.csproj" />
+    <ProjectReference Include="..\AutoQ.AgenticAI.Shared\AutoQ.AgenticAI.Shared.csproj" />
+    <ProjectReference Include="..\AutoQ.AgenticAI.Infrastructure\AutoQ.AgenticAI.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

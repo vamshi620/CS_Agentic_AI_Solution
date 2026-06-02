@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>preview</LangVersion>
+    <RootNamespace>AutoQ.AgenticAI.Worker</RootNamespace>
+    <UserSecretsId>autoq-worker-secrets</UserSecretsId>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.0" />
+    <PackageReference Include="Azure.Monitor.OpenTelemetry.Exporter" Version="1.4.0" />
+    <PackageReference Include="OpenTelemetry.Extensions.Hosting" Version="1.12.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AutoQ.AgenticAI.Domain\AutoQ.AgenticAI.Domain.csproj" />
+    <ProjectReference Include="..\AutoQ.AgenticAI.Shared\AutoQ.AgenticAI.Shared.csproj" />
+    <ProjectReference Include="..\AutoQ.AgenticAI.Infrastructure\AutoQ.AgenticAI.Infrastructure.csproj" />
+    <ProjectReference Include="..\AutoQ.AgenticAI.Agents\AutoQ.AgenticAI.Agents.csproj" />
+    <ProjectReference Include="..\AutoQ.AgenticAI.Plugins\AutoQ.AgenticAI.Plugins.csproj" />
+  </ItemGroup>
+</Project>
